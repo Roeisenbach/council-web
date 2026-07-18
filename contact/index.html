@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script src="script.js" defer></script>
+  <script src="../chatbot.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="צרו קשר עם מועצת התלמידים והנוער של ירושלים. דרכי התקשרות, טופס תלונות ובקשות לנוער הירושלמי.">
+  <link rel="icon" href="../images/logo.png"/>
+  <title>צור קשר - מועצת התלמידים והנוער של ירושלים</title>
+</head>
+<body data-page="contact">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="פתח תפריט ניווט">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="header-line" role="navigation" aria-label="ניווט ראשי">
+    <div class="logo nav-logo">
+      <img src="/images/logo.png" alt="לוגו" />
+    </div>
+    <div class="link"><a href="../home/">בית</a></div>
+    <div class="link"><a href="../about/">מי אנחנו</a></div>
+    <div class="link"><a href="../activity/">העשייה שלנו</a></div>
+    <div class="link"><a href="../news/">חדשות</a></div>
+    <div class="link"><a href="../rights/">זכויות תלמידים</a></div>
+    <div class="link"><a href="../helpyou/">חמ"ל והתנדבויות</a></div>
+    <div class="link"><a href="../contact/">צור קשר</a></div>
+  </nav>
+
+  <header>
+    <div class="header-brand">
+      <div class="logo logo-jlm">
+        <img src="/images/jlm-logo.png" alt="לוגו ירושלים" />
+      </div>
+      <div class="logo logo-header">
+        <img src="/images/header-logos.png" alt="לוגו כותרת" />
+      </div>
+    </div>
+    <h1>צור קשר</h1>
+    <p>מועצת התלמידים והנוער של ירושלים כאן בשבילכם</p>
+  </header>
+
+  <main>
+    <section id="contact" class="section">
+      <div class="section-content">
+        <h2>דרכי התקשרות</h2>
+        <div class="contact-grid">
+          <div class="card" style="text-align:center;">
+            <span style="font-size:2.2rem; display:block; margin-bottom:8px;">📧</span>
+            <h3>דוא"ל רשמי</h3>
+            <p id="contactEmail">teen.jerusalem@gmail.com</p>
+          </div>
+          <div class="card" style="text-align:center;">
+            <span style="font-size:2.2rem; display:block; margin-bottom:8px;">💬</span>
+            <h3>וואטסאפ מועצה</h3>
+            <p><a id="whatsappLink" href="#" target="_blank" style="color:#0022CC; text-decoration:none; font-weight:bold;">טוען מספר...</a></p>
+          </div>
+          <div class="card" style="text-align:center;">
+            <span style="font-size:2.2rem; display:block; margin-bottom:8px;">📱</span>
+            <h3>אינסטגרם</h3>
+            <p><a id="instagramLink" href="#" target="_blank" style="color:#0022CC; text-decoration:none; font-weight:bold;">טוען שם משתמש...</a></p>
+          </div>
+        </div>
+
+        <div class="message-form">
+          <h3>תיבת הפניות והבקשות שלנו</h3>
+          <p>יש לכם רעיון חדש? תלונה על התנהלות בבית הספר? רוצים לשתף פעולה? כתבו לנו וניצור קשר בחזרה!</p>
+          <form class="contact-form" action="https://formspree.io/f/xdabepra" method="POST">
+            <input type="hidden" name="_subject" value="הודעה חדשה מאתר מועצת התלמידים" />
+            <label>
+              שם מלא
+              <input type="text" name="name" placeholder="השם שלך" required>
+            </label>
+            <label>
+              דוא"ל ליצירת קשר
+              <input type="email" name="_replyto" placeholder="כתובת הדוא&quot;ל שלך" required>
+            </label>
+            <label>
+              תוכן הפנייה
+              <textarea name="message" rows="5" placeholder="כתבו כאן את פרטי הבקשה או התלונה..." required></textarea>
+            </label>
+            <button type="submit">שלח פנייה</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>קישורים חשובים</h3>
+        <ul>
+          <li><a href="../home/">דף הבית</a></li>
+          <li><a href="../about/">מי אנחנו</a></li>
+          <li><a href="../activity/">העשייה שלנו</a></li>
+          <li><a href="../news/">חדשות</a></li>
+          <li><a href="../rights/">זכויות תלמידים</a></li>
+          <li><a href="../helpyou/">חמ"ל והתנדבויות</a></li>
+          <li><a href="../contact/">צור קשר</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>אודות ומדיניות</h3>
+        <ul>
+          <li><a href="../legal/privacy.html">מדיניות פרטיות</a></li>
+          <li><a href="../legal/terms.html">תנאי השימוש</a></li>
+          <li><a href="../legal/accessibility.html">הנגישות</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>צור קשר</h3>
+        <ul>
+          <li><a href="mailto:teen.jerusalem@gmail.com">📧 teen.jerusalem@gmail.com</a></li>
+          <li><a href="https://wa.me/972503188704">💬 050-318-8704</a></li>
+          <li><a href="https://instagram.com/teen.jlm" target="_blank">📱 @teen.jlm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 מועצת התלמידים והנוער של ירושלים. כל הזכויות שמורות.</p>
+    </div>
+  </footer>
+</body>
+</html>

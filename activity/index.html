@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script src="script.js" defer></script>
+  <script src="../chatbot.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="העשייה שלנו - סיכומי מליאות, פגישות עם העירייה, מיזמים, וייצוג בוועדות. מועצת התלמידים והנוער ירושלים.">
+  <link rel="icon" href="../images/logo.png"/>
+  <title>העשייה שלנו - מועצת התלמידים והנוער של ירושלים</title>
+</head>
+<body data-page="activity">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="פתח תפריט ניווט">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="header-line" role="navigation" aria-label="ניווט ראשי">
+    <div class="logo nav-logo">
+      <img src="../images/logo.png" alt="לוגו" />
+    </div>
+    <div class="link"><a href="../home/">בית</a></div>
+    <div class="link"><a href="../about/">מי אנחנו</a></div>
+    <div class="link"><a href="../activity/">העשייה שלנו</a></div>
+    <div class="link"><a href="../news/">חדשות</a></div>
+    <div class="link"><a href="../rights/">זכויות תלמידים</a></div>
+    <div class="link"><a href="../helpyou/">חמ"ל והתנדבויות</a></div>
+    <div class="link"><a href="../contact/">צור קשר</a></div>
+  </nav>
+
+  <header>
+    <div class="header-brand">
+      <div class="logo logo-jlm">
+        <img src="../images/jlm-logo.png" alt="לוגו ירושלים" />
+      </div>
+      <div class="logo logo-header">
+        <img src="../images/header-logos.png" alt="לוגו כותרת" />
+      </div>
+    </div>
+    <h1>העשייה שלנו</h1>
+    <p>כל הפעילויות, המיזמים והעשייה הציבורית של מועצת הנוער ירושלים</p>
+  </header>
+
+  <main>
+    <section id="weekly-updates" class="section">
+      <div class="section-content">
+        <h2>מה חדש השבוע?</h2>
+        <div id="weeklyActivityList" class="news cards home-news">
+          <p>טוען עדכונים שבועיים...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="plenums" class="section">
+      <div class="section-content">
+        <h2>סיכומי מליאות</h2>
+        <p>כאן מפורסמים סיכומי המליאות הרשמיים והחלטות המועצה שהתקבלו בדיונים הדמוקרטיים של נציגי הנוער:</p>
+        <div class="cards">
+          <div class="card">
+            <h3>סיכום מליאת מאי 2026</h3>
+            <p class="card-date" style="color:rgba(0,0,0,0.55); margin-bottom:8px;">15 במאי 2026</p>
+            <p>במליאה זו דנו על תקציב אירועי הקיץ לנוער בעיר, אישרנו את תיקוני התקנון החדשים, וקיימנו דיון מיוחד בנושא בריאות הנפש בקרב תלמידי תיכון.</p>
+            <a href="#" class="badge" style="text-decoration:none;">הורדת קובץ PDF &darr;</a>
+          </div>
+          <div class="card">
+            <h3>סיכום מליאת אפריל 2026</h3>
+            <p class="card-date" style="color:rgba(0,0,0,0.55); margin-bottom:8px;">12 באפריל 2026</p>
+            <p>המליאה אירחה את נציגי אגף החינוך בעיריית ירושלים לשיח בנושא סביבות לימוד טכנולוגיות וחלוקת מלגות לתלמידים מצטיינים חברתית.</p>
+            <a href="#" class="badge" style="text-decoration:none;">הורדת קובץ PDF &darr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="municipality-meetings" class="section">
+      <div class="section-content">
+        <h2>פגישות עם העירייה</h2>
+        <p>המועצה מייצגת את הנוער מול בכירי העירייה בפגישות עבודה שוטפות:</p>
+        <ul class="hero-list">
+          <li>
+            <strong>פגישת עבודה עם ראש העיר (מאי 2026)</strong>
+            דיון ממוקד בנושא קידום מרחבי נוער חדשים בשכונות העיר והגדלת שעות הפעילות של מועדוני הנוער. ראש העיר הבטיח לתמוך תקציבית.
+          </li>
+          <li>
+            <strong>דיון עם ראש מנח"י (מינהל חינוך ירושלים)</strong>
+            הצגת תלונות תלמידים לגבי עומסי המבחנים בתקופת הבגרויות וגיבוש מתווה משותף להקלות עירוניות.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-content">
+        <h2>המיזמים שלנו</h2>
+        <p>המועצה יוזמת ומקדמת פרויקטים מיוחדים לרווחת הנוער בירושלים:</p>
+        <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+          <div class="card">
+            <h3>כרטיס ירושלמי צעיר</h3>
+            <p>מיזם להנפקת כרטיס הטבות עירוני לבני נוער המעניק הנחות משמעותיות בבתי קפה, אטרקציות, אירועי תרבות וספורט בעיר.</p>
+          </div>
+          <div class="card">
+            <h3>ליגת הקט-רגל העירונית לנוער</h3>
+            <p>טורניר כדורגל שכונתי המיועד לחיבור בין קבוצות נוער מכלל המגזרים והשכונות בירושלים, ברוח של סובלנות ומשחק הוגן.</p>
+          </div>
+          <div class="card">
+            <h3>נבחרת המשפיעים הצעירה</h3>
+            <p>תכנית מנהיגות שנתית להכשרת שגרירים צעירים מהשכונות השונות, לקידום מעורבות חברתית ויזמות בקהילה.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="committees" class="section">
+      <div class="section-content">
+        <h2>ייצוג בוועדות העירייה</h2>
+        <p>חברי המועצה משתתפים באופן קבוע בוועדות העירוניות הרשמיות כנציגי הנוער הירושלמי, כדי לוודא שכל החלטה עירונית לוקחת בחשבון את צרכי הצעירים:</p>
+        <div style="overflow-x: auto; margin-top:16px;">
+          <table style="width: 100%; border-collapse: collapse; border: 1px solid rgba(0, 34, 204, 0.2); text-align: right;">
+            <thead>
+              <tr style="background: rgba(0, 34, 204, 0.1); border-bottom: 2px solid #0022CC;">
+                <th style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">שם הוועדה</th>
+                <th style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">נציג המועצה</th>
+                <th style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">תחומי עיסוק ופעילות המועצה</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid rgba(0, 34, 204, 0.15);">
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2); font-weight:600;">ועדת החינוך העירונית</td>
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">יו"ר המועצה</td>
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">הצגת עמדות הנוער לגבי תוכניות הלימודים, תשתיות בתי הספר, וימי תרבות לתלמידים.</td>
+              </tr>
+              <tr style="border-bottom: 1px solid rgba(0, 34, 204, 0.15); background: rgba(0, 34, 204, 0.02);">
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2); font-weight:600;">הוועדה למלחמה בסמים ואלכוהול</td>
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">יו"ר ועדת נוער וקהילה</td>
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">קידום תוכניות הסברה ומניעה מותאמות לנוער בבתי הספר ובמרחבי הפנאי השכונתיים.</td>
+              </tr>
+              <tr style="border-bottom: 1px solid rgba(0, 34, 204, 0.15);">
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2); font-weight:600;">ועדת איכות הסביבה והקיימות</td>
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">נציג ועדת אקלים לנוער</td>
+                <td style="padding: 12px; border: 1px solid rgba(0, 34, 204, 0.2);">ייצוג קול הנוער במאבק במשבר האקלים, קידום מחזור בבתי ספר, ואירועים סביבתיים ירוקים.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>קישורים חשובים</h3>
+        <ul>
+          <li><a href="../home/">דף הבית</a></li>
+          <li><a href="../about/">מי אנחנו</a></li>
+          <li><a href="../activity/">העשייה שלנו</a></li>
+          <li><a href="../news/">חדשות</a></li>
+          <li><a href="../rights/">זכויות תלמידים</a></li>
+          <li><a href="../helpyou/">חמ"ל והתנדבויות</a></li>
+          <li><a href="../contact/">צור קשר</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>אודות ומדיניות</h3>
+        <ul>
+          <li><a href="../legal/privacy.html">מדיניות פרטיות</a></li>
+          <li><a href="../legal/terms.html">תנאי השימוש</a></li>
+          <li><a href="../legal/accessibility.html">הנגישות</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>צור קשר</h3>
+        <ul>
+          <li><a href="mailto:teen.jerusalem@gmail.com">📧 teen.jerusalem@gmail.com</a></li>
+          <li><a href="https://wa.me/972503188704">💬 050-318-8704</a></li>
+          <li><a href="https://instagram.com/teen.jlm" target="_blank">📱 @teen.jlm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 מועצת התלמידים והנוער של ירושלים. כל הזכויות שמורות.</p>
+    </div>
+  </footer>
+</body>
+</html>

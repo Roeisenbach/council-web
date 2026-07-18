@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script src="script.js" defer></script>
+  <script src="../chatbot.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="חמ\"ל, התנדבויות וקורסים מבית מועצת התלמידים והנוער של ירושלים. גלו דרכים להתנדב ולהוביל.">
+  <link rel="icon" href="../images/logo.png"/>
+  <title>חמ"ל והתנדבויות - מועצת התלמידים והנוער של ירושלים</title>
+</head>
+<body data-page="helpyou">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="פתח תפריט ניווט">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="header-line" role="navigation" aria-label="ניווט ראשי">
+    <div class="logo nav-logo">
+      <img src="/images/logo.png" alt="לוגו" />
+    </div>
+    <div class="link"><a href="../home/">בית</a></div>
+    <div class="link"><a href="../about/">מי אנחנו</a></div>
+    <div class="link"><a href="../activity/">העשייה שלנו</a></div>
+    <div class="link"><a href="../news/">חדשות</a></div>
+    <div class="link"><a href="../rights/">זכויות תלמידים</a></div>
+    <div class="link"><a href="../helpyou/">חמ"ל והתנדבויות</a></div>
+    <div class="link"><a href="../contact/">צור קשר</a></div>
+  </nav>
+
+  <header>
+    <div class="header-brand">
+      <div class="logo logo-jlm">
+        <img src="../images/jlm-logo.png" alt="לוגו ירושלים" />
+      </div>
+      <div class="logo logo-header">
+        <img src="../images/header-logos.png" alt="לוגו כותרת" />
+      </div>
+    </div>
+    <h1>חמ"ל, התנדבות וקורסים</h1>
+    <p>המועצה מחברת אתכם לעשייה משמעותית בשגרה ובחירום</p>
+  </header>
+
+  <main>
+    <section id="hamal-section" class="section">
+      <div class="section-content">
+        <h2>חמ"ל הנוער העירוני</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <div id="hamalText">
+              <p>טוען מידע על החמ"ל...</p>
+            </div>
+            <p style="margin-top:12px;">חמ"ל הנוער (חדר מצב) הוקם במטרה לתת מענה מהיר ומאורגן לצרכי הקהילה והתושבים. אנו מרכזים פניות של סיוע פיזי, חלוקת מזון, ליווי משפחות, פעילויות הפגה לילדים במקלטים ועוד. החמ"ל מופעל כולו על ידי בני נוער מתנדבים המוכשרים לכך.</p>
+          </div>
+          <div class="card" style="width: min(320px, 100%); border-top: 3px solid #0022CC; flex-shrink: 0;">
+            <h3 style="margin-top:0;">זקוקים לעזרה או רוצים לדווח?</h3>
+            <p style="font-size:0.9rem;">אם אתם משפחה הזקוקה לסיוע, או מוסד שמחפש מתנדבים, פנו אלינו ונשתדל לתת מענה מהיר.</p>
+            <a href="../contact/" class="badge" style="text-decoration:none; display:inline-block; margin-top:8px;">פנו לחמ"ל &larr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="volunteer-section" class="section">
+      <div class="section-content">
+        <h2>התנדבויות נוער</h2>
+        <div id="volunteerText">
+          <p>טוען מידע על התנדבויות...</p>
+        </div>
+        <p style="margin-top:12px;">מגוון אפיקי התנדבות פתוחים בפניכם במהלך השנה כולה: סיוע לקשישים, חונכות לתלמידים צעירים, התנדבות במרכזי קהילה, איסוף ואריזת מזון, ועוד. התנדבות דרך מועצת הנוער מוכרת כמעורבות חברתית ומחויבות אישית לבתי הספר.</p>
+        <div class="cards" style="margin-top:20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+          <div class="card">
+            <h3 style="color:#0022CC;">מתנדבים בקהילה</h3>
+            <p>חונכות וליווי של ילדים בעלי צרכים מיוחדים במרכזים העירוניים בעיר.</p>
+          </div>
+          <div class="card">
+            <h3 style="color:#0022CC;">נוער למען קשישים</h3>
+            <p>חלוקת ערכות חג, סיוע טכנולוגי בסיסי והפגת בדידות בקרב אזרחים ותיקים בירושלים.</p>
+          </div>
+          <div class="card">
+            <h3 style="color:#0022CC;">ירושלים ירוקה</h3>
+            <p>התנדבות במיזמים סביבתיים, הקמת גינות קהילתיות וניקוי שטחים פתוחים ויערות מסביב לעיר.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses-section" class="section">
+      <div class="section-content">
+        <h2>קורסים והכשרות</h2>
+        <div id="coursesText">
+          <p>טוען מידע על קורסים...</p>
+        </div>
+        <p style="margin-top:12px;">המועצה שואפת להעניק לכם כלים להובלה והשפעה. אנו מציעים מגוון קורסים מקצועיים בנושאים של עמידה מול קהל, ניהול פרויקטים, פיתוח מנהיגות, תקשורת והסברה דיגיטלית. ההכשרות מועברות על ידי מיטב המרצים בשותפות עם עיריית ירושלים.</p>
+        <div class="cards" style="margin-top:20px;">
+          <div class="card">
+            <h3 style="color:#0022CC;">קורס מנהיגות ודיבייט</h3>
+            <p>רכישת כלי שכנוע, פיתוח חשיבה ביקורתית, עמידה מול קהל וניהול דיונים מורכבים.</p>
+          </div>
+          <div class="card">
+            <h3 style="color:#0022CC;">ניהול ויזמות פרויקטים</h3>
+            <p>איך לוקחים רעיון חברתי והופכים אותו למיזם אמיתי בעיר - משלב התכנון ועד לביצוע ותקצוב.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>קישורים חשובים</h3>
+        <ul>
+          <li><a href="../home/">דף הבית</a></li>
+          <li><a href="../about/">מי אנחנו</a></li>
+          <li><a href="../activity/">העשייה שלנו</a></li>
+          <li><a href="../news/">חדשות</a></li>
+          <li><a href="../rights/">זכויות תלמידים</a></li>
+          <li><a href="../helpyou/">חמ"ל והתנדבויות</a></li>
+          <li><a href="../contact/">צור קשר</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>אודות ומדיניות</h3>
+        <ul>
+          <li><a href="../legal/privacy.html">מדיניות פרטיות</a></li>
+          <li><a href="../legal/terms.html">תנאי השימוש</a></li>
+          <li><a href="../legal/accessibility.html">הנגישות</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>צור קשר</h3>
+        <ul>
+          <li><a href="mailto:teen.jerusalem@gmail.com">📧 teen.jerusalem@gmail.com</a></li>
+          <li><a href="https://wa.me/972503188704">💬 050-318-8704</a></li>
+          <li><a href="https://instagram.com/teen.jlm" target="_blank">📱 @teen.jlm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 מועצת התלמידים והנוער של ירושלים. כל הזכויות שמורות.</p>
+    </div>
+  </footer>
+</body>
+</html>

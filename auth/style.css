@@ -1,0 +1,62 @@
+/* auth/style.css */
+.auth-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.auth-modal {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  padding: 24px 32px;
+  width: 320px;
+  max-width: 90%;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.auth-title {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.auth-form label {
+  display: block;
+  margin-top: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #222;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.auth-submit {
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: #47a2a8;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.auth-submit:hover {
+  background: #3592a0;
+}
